@@ -3,14 +3,10 @@
 [intermitotic time](https://github.com/remoford/IMT_FAST/wiki/intermitotic-time)
 &
 
+[drift diffusion threshold and the inverse gaussian distribution]()
 
 
 
-drift diffusion passage
-&
-
-inverse gaussian
-&
 
 multistage processes as convolution
 &
