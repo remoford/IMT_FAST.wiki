@@ -1,5 +1,4 @@
-introduction to the quals task
-*
+[introduction](https://github.com/remoford/IMT_FAST/wiki/introduction-to-the-quals-task)
 
 intermitotic time
 &
