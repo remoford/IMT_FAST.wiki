@@ -5,7 +5,7 @@
 
 [drift diffusion threshold and the inverse gaussian distribution](https://github.com/remoford/IMT_FAST/wiki/drift-diffusion-threshold-and-the-inverse-gaussian-distribution)
 
-[multistage processes as convolution]()
+[multistage processes as convolution](https://github.com/remoford/IMT_FAST/wiki/multistage-processes-as-convolution)
 &
 
 likelihood
