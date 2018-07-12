@@ -1,6 +1,6 @@
 [introduction](https://github.com/remoford/IMT_FAST/wiki/introduction-to-the-quals-task)
 
-intermitotic time
+[intermitotic time](https://github.com/remoford/IMT_FAST/wiki/intermitotic-time)
 &
 
 signaling networks
